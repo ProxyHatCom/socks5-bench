@@ -75,6 +75,12 @@ If you route traffic through SOCKS5 proxies you need answers before putting them
 
 ## Install
 
+```bash
+pipx install socks5-bench
+```
+
+Or, until you have it from PyPI, straight from git (always works):
+
 **macOS**
 
 ```bash

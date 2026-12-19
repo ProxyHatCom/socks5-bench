@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **socks5-bench is archived.** Its checks now live in [**proxyvet**](https://github.com/ProxyHatCom/proxyvet), one CLI for liveness, anonymity, ASN and IP type, DNSBL listings, latency and IP-rotation bench: `pipx install proxyvet`. This repository and the PyPI release stay available but get no updates.
+
 <div align="center">
 
 # socks5-bench
